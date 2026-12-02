@@ -1,0 +1,6 @@
+# Nameclick Chrome Extension Dogfooding Report (Bounty #147)
+
+- **What I tried:** Installed Nameclick (`hnknkbjoidfdjocmdjjfchiggmgmcojl`) directly from the official Chrome Web Store in Google Chrome, opened the toolbar popup initially (showing `3 left today`), and then navigated to Sindre Sorhus's public GitHub profile (`https://github.com/sindresorhus`) to trigger a lookup via the Nameclick extension around `2026-12-02T13:35:30Z`.
+- **What happened:** Nameclick automatically detected the GitHub profile (`Sindre Sorhus`, `Open-sourcerer · Open Source`, GitHub handle `sindresorhus`), resolved an email result marked `Unverified · Found 18 Nov 2026`, offered a one-click copy button and `Save` action, and updated my remaining daily quota from `3 left today` to `2 left today`.
+- **Specific UX observation:** When I first clicked the Nameclick icon while still on the Chrome Web Store tab, the search input pre-filled with `"Nameclick"` and displayed `"Add their surname."`—auto-detecting that the current page is not a person profile (or leaving the search field blank on non-profile sites like the Chrome Web Store) would make the initial onboarding moment slightly clearer.
+- **Overall takeaway:** On an actual GitHub profile page, detection and lookup worked smoothly and quickly with clear status indicators (`Unverified` + discovery date) and a clean dark UI.
